@@ -1,6 +1,6 @@
 # Stealth Factory
 
-A static landing page for https://stealthfactory.com with the supplied SF logo and “Make.”
+A static site for https://stealthfactory.com, with product pages for [max](max/) and [Leo](leo/).
 
 ## Preview
 

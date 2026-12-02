@@ -18,7 +18,8 @@
   --muted: #565356;
   --paper: #fbfaf7;
   --line: #d7d4cc;
-  --red: #ed2024;
+  --red: #ed2025;
+  --blue: #2c4c89;
   --daily: #cfd5ff;
   --page: #f6df88;
   font: 100%/1.55 Inter, -apple-system, system-ui, sans-serif;
@@ -46,10 +47,10 @@ a:hover { text-decoration-thickness: .13em }
 .hero { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.06fr); align-items: center; gap: 2rem; padding-block: clamp(3rem,6vw,6.2rem) clamp(3.4rem,7vw,6rem) }
 h1, h2, h3 { text-wrap: balance }
 h1 { font-size: clamp(4.4rem,7.1vw,7rem); font-weight: 650; line-height: .97; letter-spacing: -.058em; word-spacing: .045em }
-h1 em { font-weight: 640; margin-left: -.025em; color: #bc252b }
+h1 em { font-weight: 640; margin-left: -.025em; color: var(--red) }
 .intro > p { font-size: clamp(1.03rem,1.35vw,1.16rem); line-height: 1.53; max-width: 34ch; margin: 1.45rem 0; color: var(--muted) }
 .download { display: inline-flex; padding: .76rem 1.23rem; background: var(--ink); color: white; border-radius: .62rem; text-decoration: none; font-weight: 630 }
-.download:hover { background: #942027 }
+.download:hover { background: var(--blue) }
 .requirements { display: block; margin-top: .55rem; color: var(--muted); font-size: .86rem }
 .papers { position: relative; isolation: isolate; aspect-ratio: 1.22; container-type: inline-size; background-image: radial-gradient(#d9d5cd 1px, transparent 1.3px); background-size: 17px 17px }
 .sheet { position: absolute; border: 1px solid #35323b26; box-shadow: 1px 3px 0 #3a30301a, 3px 12px 19px -14px #37303e60; font-size: 3.05cqw; line-height: 1.5 }
@@ -59,7 +60,7 @@ h1 em { font-weight: 640; margin-left: -.025em; color: #bc252b }
 .sheet ul { padding: 3.6cqw 0 0 3.2cqw }
 .sheet li + li { margin-top: .7cqw }
 .sheet li::marker { color: #737a9d }
-.sheet li a { color: #2c4c89; font-weight: 580; text-decoration: none; border-bottom: 1px solid #8497c3 }
+.sheet li a { color: var(--blue); font-weight: 580; text-decoration: none; border-bottom: 1px solid #8497c3 }
 .sheet li a:hover { border-color: var(--ink) }
 .plan-sheet { background: #ffeaa2; width: 58%; min-height: 42%; right: 4%; bottom: 3%; transform: rotate(5deg); padding: 4.1% 5% }
 .plan-sheet .sheet-rule { background: #c99c27 }

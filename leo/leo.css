@@ -1,0 +1,198 @@
+code {
+  font-family: var(--mono);
+}
+
+.leo-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5.5rem);
+  padding-block: clamp(2.75rem, 7vw, 5.75rem);
+}
+
+.leo-intro .headline {
+  font-size: clamp(2.85rem, 6vw, 5.5rem);
+  line-height: 1.01;
+}
+
+.leo-intro em {
+  color: var(--red);
+  font-style: normal;
+}
+
+.leo-intro > p {
+  max-width: 33rem;
+  margin: 1.25rem 0 1.75rem;
+  color: var(--muted);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.65;
+}
+
+.install h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.install-command {
+  display: flex;
+  align-items: center;
+  min-height: 3.25rem;
+  gap: 0.5rem;
+  padding: 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: white;
+}
+
+.install-command code {
+  flex: 1;
+  padding-inline: 0.4rem;
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+
+.install-command button {
+  flex: 0 0 4.75rem;
+  min-height: 2.5rem;
+  border: 0;
+  border-radius: 0.35rem;
+  background: var(--blue);
+  color: white;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.install-command button:hover {
+  background: #23396a;
+}
+
+.install > a {
+  display: inline-block;
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.install > a:hover,
+.mast nav a:hover {
+  color: var(--blue);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.demo {
+  display: grid;
+  justify-items: center;
+  margin: 0;
+  padding: clamp(1rem, 4vw, 2.25rem);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--leo-wash);
+}
+
+.demo img {
+  width: clamp(10rem, 25vw, 17rem);
+  margin-top: -0.5rem;
+  margin-bottom: -0.75rem;
+}
+
+.demo figcaption,
+.demo pre {
+  width: 100%;
+  padding-inline: clamp(0.75rem, 3vw, 1.25rem);
+  background: #202838;
+}
+
+.demo figcaption {
+  padding-block: 0.65rem;
+  border-bottom: 1px solid #3e4e64;
+  border-radius: 0.65rem 0.65rem 0 0;
+  color: #d4dfef;
+  font-size: 0.875rem;
+}
+
+.demo pre {
+  margin: 0;
+  padding-block: 0.9rem 1.1rem;
+  border-radius: 0 0 0.65rem 0.65rem;
+  color: white;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+
+.demo .prompt {
+  color: #bed2ff;
+}
+
+.demo .output {
+  color: #d4dfef;
+}
+
+.recipes {
+  padding-block: clamp(1.75rem, 4vw, 3rem) clamp(3rem, 7vw, 5.75rem);
+  border-top: 1px solid var(--line);
+}
+
+.recipes h2 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 1.5rem);
+}
+
+.recipe {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  background: white;
+}
+
+.recipe h3 {
+  margin: 0;
+  font-size: 1.125rem;
+}
+
+.recipe p {
+  margin: 0.5rem 0 1rem;
+  color: var(--muted);
+}
+
+.recipe pre {
+  margin: auto 0 0;
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.4rem;
+  background: #eef2f9;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 52rem) {
+  .leo-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .recipe-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

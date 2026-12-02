@@ -4,15 +4,44 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light">
-    <meta name="description" content="Stealth Factory. Make.">
+    <meta name="description" content="Stealth Factory makes max, a private notes app for the Mac, and Leo, a command-line tool for your scripts.">
     <title>Stealth Factory — Make.</title>
     <link rel="icon" type="image/png" href="assets/sf.png">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <main class="identity" aria-label="Stealth Factory">
-      <img class="logo" src="assets/sf.png" width="1024" height="1024" alt="Stealth Factory">
-      <h1>Make.</h1>
+    <header class="mast wrap">
+      <a class="brand" href="./" aria-current="page">
+        <img src="assets/sf-rounded.png" width="32" height="32" alt="">
+        Stealth Factory
+      </a>
+    </header>
+    <main class="showcase wrap">
+      <h1 class="headline">Make.</h1>
+      <ul class="products" aria-label="Products">
+        <li>
+          <a class="product" href="max/" aria-labelledby="max-name" aria-describedby="max-description">
+            <div class="product-art max-art">
+              <img src="max/media/max-happy.webp" width="360" height="308" alt="">
+            </div>
+            <div class="product-copy">
+              <h2 id="max-name">max</h2>
+              <p id="max-description">A private notes app for daily notes and linked ideas on your Mac.</p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a class="product" href="leo/" aria-labelledby="leo-name" aria-describedby="leo-description">
+            <div class="product-art leo-art">
+              <img src="leo/assets/leo-icon.svg" width="1280" height="1280" alt="">
+            </div>
+            <div class="product-copy">
+              <h2 id="leo-name">Leo</h2>
+              <p id="leo-description">A command-line tool that runs your scripts as subcommands.</p>
+            </div>
+          </a>
+        </li>
+      </ul>
     </main>
   </body>
 </html>
