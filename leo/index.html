@@ -9,13 +9,13 @@
     <link rel="stylesheet" href="../styles.css">
     <link rel="stylesheet" href="leo.css">
     <script src="install.js" defer></script>
-    <title>Leo · Run your scripts as commands</title>
+    <title>Leo CLI | Stealth Factory</title>
   </head>
   <body>
     <header class="mast wrap">
-      <a class="brand" href="../">
-        <img src="../assets/sf-rounded.png" width="32" height="32" alt="">
-        Stealth Factory
+      <a class="brand" href="./" aria-current="page">
+        <img src="assets/leo-icon.svg" width="36" height="36" alt="">
+        Leo
       </a>
       <nav aria-label="Leo links">
         <a href="https://github.com/StealthFactory/leo">Leo on GitHub</a>
@@ -25,8 +25,8 @@
     <main class="wrap">
       <section class="leo-hero" aria-labelledby="leo-title">
         <div class="leo-intro">
-          <h1 id="leo-title" class="headline">Run your scripts with <em>Leo.</em></h1>
-          <p>Add an executable script to a workspace and call it with <code>leo &lt;name&gt;</code>. A built-in JSON store keeps values handy between runs.</p>
+          <h1 id="leo-title" class="product-headline">Run your scripts as commands</h1>
+          <p>Use the scripts you already have, or generate a starter with one command. Leo includes a local JSON store for values you want to reuse.</p>
           <div class="install">
             <h2>Install on macOS</h2>
             <div class="install-command">
@@ -40,38 +40,42 @@
 
         <figure class="demo">
           <img src="assets/leo-icon.svg" width="1280" height="1280" alt="">
-          <figcaption>Run a custom command</figcaption>
+          <figcaption>Running a custom command</figcaption>
           <pre><code><span class="prompt" aria-hidden="true">$ </span>leo hello world
 <span class="output">leo hello: world</span></code></pre>
         </figure>
       </section>
 
       <section class="recipes" aria-labelledby="recipes-title">
-        <h2 id="recipes-title">What you can do with Leo</h2>
-        <div class="recipe-grid">
-          <article class="recipe">
+        <h2 id="recipes-title" class="section-title">Try it in the terminal</h2>
+        <article class="recipe">
+          <div>
             <h3>Add a command</h3>
             <p>Generate a starter script or add an executable named <code>leo-hello</code> to a workspace or your <code>PATH</code>.</p>
-            <pre><code>leo generate hello
+          </div>
+          <pre><code>leo generate hello
 leo hello world</code></pre>
-          </article>
-          <article class="recipe">
+        </article>
+        <article class="recipe">
+          <div>
             <h3>Save and query values</h3>
             <p>Store strings and JSON locally, then read a value or query a field from the shell.</p>
-            <pre><code>leo kv limits '{"cpu":2}'
+          </div>
+          <pre><code>leo kv limits '{"cpu":2}'
 leo kv --query '.cpu' limits</code></pre>
-          </article>
-          <article class="recipe">
+        </article>
+        <article class="recipe">
+          <div>
             <h3>Copy to the clipboard</h3>
             <p>On macOS, copy a saved value or a file you can paste into another app.</p>
-            <pre><code>leo clip limits
+          </div>
+          <pre><code>leo clip limits
 leo clip ./logo.png</code></pre>
-          </article>
-        </div>
+        </article>
       </section>
     </main>
-    <footer class="leo-footer wrap">
-      <a class="brand" href="../">
+    <footer class="product-footer wrap">
+      <a class="maker" href="../">
         <img src="../assets/sf-rounded.png" width="22" height="22" alt="">
         A Stealth Factory Make.
       </a>

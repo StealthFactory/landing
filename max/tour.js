@@ -7,7 +7,7 @@ label.className = 'mobile-picker';
 label.append('Watch', picker);
 for (const link of links) {
   const [name, duration] = link.children;
-  picker.add(new Option(name.textContent + ' · ' + duration.textContent, link.hash));
+  picker.add(new Option(`${name.textContent} (${duration.textContent})`, link.hash));
 }
 playlist.prepend(label);
 
